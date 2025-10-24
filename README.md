@@ -6,10 +6,10 @@ Repositório criado para a Primeira Avaliação da disciplina Mentoria Tech sobr
 
 ---
 
-## 👨‍💻 Aluno
+## 👨‍💻 Aluno(a)
 
-* **Nome:** `[SEU NOME COMPLETO]`
-* **Matrícula:** `[SUA MATRÍCULA]`
+* **Nome:** HELOISY KAMILLY DE OLIVEIRA REIS
+**Email:** heloisy.reis@aluno.edu.pi.gov.br
 
 ---
 
